@@ -23,10 +23,10 @@ Here are some ideas to get you started:
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
 🎮 Baldur's Gate 3                  🕘 564 hrs 33 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 964 hrs 53 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 965 hrs 26 mins
 🎮 OCTOPATH TRAVELER                🕘 1 hrs 32 mins
+🎮 Phantom Blade Zero               🕘 19 hrs 16 mins
 🎮 Onimusha: Way of the Sword       🕘 32 hrs 28 mins
-💻 Wallpaper Engine                 🕘 68 hrs 42 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
