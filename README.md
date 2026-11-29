@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 🔫 Tom Clancy's Rainbow Six Siege   🕘 964 hrs 53 mins
 🎮 OCTOPATH TRAVELER                🕘 1 hrs 32 mins
 🎮 Onimusha: Way of the Sword       🕘 32 hrs 28 mins
-🎮 Divinity: Original Sin Enhanced Edition 🕘 2 hrs 58 mins
+💻 Wallpaper Engine                 🕘 68 hrs 42 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
