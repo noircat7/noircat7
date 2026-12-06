@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 🔫 Tom Clancy's Rainbow Six Siege   🕘 969 hrs 27 mins
 🎮 OCTOPATH TRAVELER                🕘 1 hrs 32 mins
 🎮 Phantom Blade Zero               🕘 19 hrs 16 mins
-🎮 Onimusha: Way of the Sword       🕘 32 hrs 28 mins
+🎮 S.T.A.L.K.E.R. 2: Heart of Chornobyl 🕘 6 hrs 3 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
