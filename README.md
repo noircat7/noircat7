@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🔫 Tom Clancy's Rainbow Six Siege   🕘 970 hrs 57 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 971 hrs 56 mins
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 86 hrs 12 mins
 🎮 Baldur's Gate 3                  🕘 564 hrs 33 mins
 🎮 Phantom Blade Zero               🕘 19 hrs 16 mins
