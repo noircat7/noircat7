@@ -25,8 +25,8 @@ Here are some ideas to get you started:
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 97 hrs 33 mins
 🔫 Tom Clancy's Rainbow Six Siege   🕘 974 hrs 37 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
-🎮 S.T.A.L.K.E.R. 2: Heart of Chornobyl 🕘 6 hrs 3 mins
 🎮 Black Myth: Wukong               🕘 106 hrs 55 mins
+🎮 Dead Cells                       🕘 13 hrs 9 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
