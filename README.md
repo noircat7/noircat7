@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 The Witcher 3: Wild Hunt — Remastered 🕘 98 hrs 35 mins
+🎮 The Witcher 3: Wild Hunt — Remastered 🕘 99 hrs 28 mins
 🔫 Tom Clancy's Rainbow Six Siege   🕘 975 hrs 26 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
 🎮 Black Myth: Wukong               🕘 106 hrs 55 mins
