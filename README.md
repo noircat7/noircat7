@@ -22,11 +22,11 @@ Here are some ideas to get you started:
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
-🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 30 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 976 hrs 12 mins
+🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 976 hrs 52 mins
+🎮 No Rest for the Wicked           🕘 6 hrs 41 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
 🎮 Dead Cells                       🕘 13 hrs 9 mins
-🎮 SteamVR                          🕘 0 hrs 7 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
