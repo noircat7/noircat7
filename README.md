@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 ```text
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
 🔫 Tom Clancy's Rainbow Six Siege   🕘 976 hrs 52 mins
-🎮 No Rest for the Wicked           🕘 6 hrs 41 mins
+🎮 No Rest for the Wicked           🕘 7 hrs 4 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
 🎮 Dead Cells                       🕘 13 hrs 9 mins
 ```
