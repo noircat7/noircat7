@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 🔫 Tom Clancy's Rainbow Six Siege   🕘 980 hrs 7 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
-💻 Wallpaper Engine                 🕘 69 hrs 3 mins
+🎮 Baldur's Gate 3                  🕘 565 hrs 1 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
