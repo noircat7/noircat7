@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 979 hrs 43 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 980 hrs 7 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
 🎮 The Stanley Parable: Ultra Deluxe 🕘 4 hrs 16 mins
 💻 Wallpaper Engine                 🕘 69 hrs 3 mins
