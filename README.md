@@ -25,8 +25,8 @@ Here are some ideas to get you started:
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
 🔫 Tom Clancy's Rainbow Six Siege   🕘 980 hrs 29 mins
+🎮 Metro 2033 Redux                 🕘 10 hrs 36 mins
 🎮 Baldur's Gate 3                  🕘 565 hrs 1 mins
-💻 Wallpaper Engine                 🕘 69 hrs 3 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
