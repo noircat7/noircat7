@@ -24,9 +24,9 @@ Here are some ideas to get you started:
 ```text
 🎮 Metro 2033 Redux                 🕘 18 hrs 15 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 981 hrs 21 mins
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 980 hrs 29 mins
-🎮 Baldur's Gate 3                  🕘 565 hrs 1 mins
+🎮 Metro: Last Light Redux          🕘 1 hrs 14 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
