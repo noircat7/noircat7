@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 ```text
 🎮 Metro 2033 Redux                 🕘 18 hrs 15 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 981 hrs 44 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 982 hrs 26 mins
 🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
 🎮 Metro: Last Light Redux          🕘 1 hrs 14 mins
 ```
