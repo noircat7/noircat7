@@ -22,11 +22,11 @@ Here are some ideas to get you started:
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/47453a1c5c38b7742b7a276d212a5abf" target="_blank">🎮 Recently played Steam games</a>
 ```text
+🎮 Metro: Last Light Redux          🕘 12 hrs 21 mins
 🎮 Metro 2033 Redux                 🕘 18 hrs 15 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 983 hrs 30 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 982 hrs 55 mins
-🎮 Metro: Last Light Redux          🕘 6 hrs 35 mins
-🎮 The Witcher 3: Wild Hunt — Remastered 🕘 103 hrs 55 mins
+🍳 PUBG: BATTLEGROUNDS              🕘 234 hrs 49 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
