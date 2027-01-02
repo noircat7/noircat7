@@ -24,9 +24,9 @@ Here are some ideas to get you started:
 ```text
 🎮 Metro: Last Light Redux          🕘 12 hrs 21 mins
 🎮 Metro 2033 Redux                 🕘 18 hrs 15 mins
-🔫 Tom Clancy's Rainbow Six Siege   🕘 983 hrs 30 mins
+🔫 Tom Clancy's Rainbow Six Siege   🕘 983 hrs 57 mins
+🎮 Metro Exodus Enhanced Edition    🕘 3 hrs 21 mins
 🎮 No Rest for the Wicked           🕘 9 hrs 35 mins
-🍳 PUBG: BATTLEGROUNDS              🕘 234 hrs 49 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
